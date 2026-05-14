@@ -1,0 +1,371 @@
+{
+  "info": {
+    "_postman_id": "3331738b-e7f9-40f5-9004-d5dc47993415",
+    "name": "MentalHealthJournal",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54672010",
+    "_collection_link": "https://go.postman.co/collection/54672010-3331738b-e7f9-40f5-9004-d5dc47993415?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "RegisterUser",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"imath\",\r\n  \"email\": \"imath@gmail.com\",\r\n  \"password\": \"abc@123\",\r\n  \"bio\":\"shortperson\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getuserprofile",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"imath\",\r\n  \"email\": \"imath@gmail.com\",\r\n  \"password\": \"abc@123\",\r\n  \"bio\":\"shortperson\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateuser",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"imath hasan\",\r\n  \"bio\":\"heightperson\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/users/6a05fd54e49629696e97949c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "users",
+            "6a05fd54e49629696e97949c"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteuser",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"imath hasan\",\r\n  \"bio\":\"heightperson\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/users/6a05fd54e49629696e97949c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "users",
+            "6a05fd54e49629696e97949c"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createjournel",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"userId\": \"6a05ffc0e49629696e9794a6\",\r\n    \"title\": \"Feeling Productive Today\",\r\n    \"content\": \"Completed my assignment early and spent some time learning MongoDB aggregation.\",\r\n    \"mood\": \"happy\",\r\n    \"tags\": [\r\n        \"study\",\r\n        \"productivity\",\r\n        \"mongodb\"\r\n    ],\r\n    \"isPrivate\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/journals",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "journals"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getjournal",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"userId\": \"6a05ffc0e49629696e9794a6\",\r\n    \"title\": \"Feeling sad Today\",\r\n    \"mood\": \"sad\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/journals/6a05ffc0e49629696e9794a6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "journals",
+            "6a05ffc0e49629696e9794a6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deletejournal",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"Feeling sad Today\",\r\n    \"mood\": \"sad\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/journals/6a06024ee49629696e9794b4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "journals",
+            "6a06024ee49629696e9794b4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updatejournal",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"userId\": \"6a05ffc0e49629696e9794a6\",\r\n    \"title\": \"Feeling sad Today\",\r\n    \"mood\": \"sad\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/journals/6a06024ee49629696e9794b4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "journals",
+            "6a06024ee49629696e9794b4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "logmood",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"userId\": \"6a05ffc0e49629696e9794a6\",\r\n    \"mood\": \"sad\",\r\n    \"intensity\": 5, // 1–10 scale\r\n    \"note\": \"sick\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/moods",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "moods"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getmood",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"userId\": \"6a05ffc0e49629696e9794a6\",\r\n    \"mood\": \"sad\",\r\n    \"intensity\": 5, // 1–10 scale\r\n    \"note\": \"sick\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/moods/6a05ffc0e49629696e9794a6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "moods",
+            "6a05ffc0e49629696e9794a6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deletelog",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \r\n    \"mood\": \"sad\",\r\n    \"intensity\": 7, // 1–10 scale\r\n    \"note\": \"sick\"\r\n    \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/moods/6a06044be49629696e9794bf",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "moods",
+            "6a06044be49629696e9794bf"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
